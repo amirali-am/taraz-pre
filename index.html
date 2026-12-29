@@ -1,0 +1,328 @@
+﻿<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>باشگاه بانوان تاراز در گلستان اهواز | رشته‌ها و برنامه هفتگی</title>
+  <meta name="description" content="برنامه هفتگی کلاس‌های باشگاه ورزشی بانوان تاراز در کوی گلستان اهواز را ببینید. با مربیان بدنسازی، فیتنس، پیلاتس، یوگا و دیگر رشته‌ها آشنا شوید و با پذیرش تماس بگیرید.">
+  <meta name="theme-color" content="#041621">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="باشگاه بانوان تاراز">
+  <meta property="og:title" content="باشگاه بانوان تاراز در گلستان اهواز">
+  <meta property="og:description" content="معرفی ۸ رشته ورزشی، مربیان، ساعت کلاس‌ها و راه‌های تماس با باشگاه تاراز اهواز">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "باشگاه ورزشی بانوان تاراز",
+    "telephone": ["+986133742053", "+986133742001"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "کوی گلستان، خیابان خرداد، بین اسفند و اقبال، پلاک ۴۰۵",
+      "addressLocality": "اهواز",
+      "addressRegion": "خوزستان",
+      "addressCountry": "IR"
+    },
+    "sport": ["بدنسازی", "پیلاتس", "یوگا", "فیتنس", "ژیمناستیک", "تکواندو", "کیک بوکسینگ", "ایساتیس"]
+  }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="home">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home"><svg viewBox="0 0 56 40" aria-hidden="true"><path d="M8 3H55L50 13H3ZM20 16H33L23 38H10ZM37 16H49L44 26H32Z"/></svg>تاراز</a>
+    <button id="menu" aria-label="منوی سایت" aria-expanded="false" aria-controls="links">☰</button>
+    <nav id="links">
+      <a href="#home">خانه</a><a href="#classes">رشته‌ها</a><a href="#team">مربیان</a>
+      <a href="#staff">کادر اداری</a>
+      <a href="#schedule">برنامه هفتگی</a><a href="#awards">افتخارات</a><a href="#cafeMenu">بوفه</a>
+      <a href="#contact">تماس با ما</a>
+    </nav>
+    <a class="btn" href="#schedule">انتخاب کلاس <span>↙</span></a>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="photo" id="cover"></div>
+    <div class="wrap">
+      <div class="intro">
+        <h1><small>باشگاه بانوان تاراز در گلستان اهواز</small>با ریتم خودت<br><em>قوی‌تر شو</em></h1>
+        <p>از تمرین با وزنه تا آرامش یوگا، توی تاراز برای هر هدفی یه کلاس پیدا می‌کنی.</p>
+        <div class="actions"><a class="btn" href="#classes">معرفی رشته‌ها <span>←</span></a><a class="btn outline" href="#team">آشنایی با مربیان</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap stats">
+    <a href="#classes"><b>۸</b>رشته ورزشی</a><a href="#team"><b>۱۲</b>مربی</a>
+    <a href="#schedule"><b>۰۶</b>روز تمرین</a><a href="#awards"><b data-nosnippet>۰۵</b><span data-nosnippet>مدال‌آور</span></a>
+  </div>
+  <div class="note wrap" data-nosnippet>اطلاعات افتخارات و منوی بوفه نمونه‌اند.</div>
+  <section class="wrap split" id="about">
+    <div class="photo" id="club"></div>
+    <div><small>درباره تاراز</small><h2>باشگاهی برای بانوان،<br>از اولین تمرین تا مسابقه</h2>
+      <p>اگه تازه شروع کردی، با کلاس‌های پایه و تمرین‌های ساده آشنا شو. اگه برای مسابقه آماده می‌شی، تخصص مربی‌ها رو بررسی کن و برنامه‌ات رو بچین.</p>
+      <a class="btn outline" href="#faq">سوالات متداول ←</a>
+    </div>
+  </section>
+  <section class="wrap" id="classes">
+    <small>رشته‌های ورزشی</small>
+    <div class="slider-head">
+      <h2>رشته‌های ورزشی باشگاه تاراز</h2>
+      <div class="controls">
+        <button aria-controls="sports" aria-label="رشته قبلی" id="prevSport">→</button>
+        <output id="sportRange"></output>
+        <button aria-controls="sports" aria-label="رشته بعدی" id="nextSport">←</button>
+      </div>
+    </div>
+    <div id="sports" tabindex="0" role="region" aria-label="رشته‌های ورزشی" aria-roledescription="اسلایدر">
+      <article><b>۰۱</b><h3>بدنسازی</h3><p>یاسمن چنانه، شادی علیدادی، ملیکا ملکی، طلعت آقاجری</p><div class="photo" id="strength"></div></article>
+      <article><b>۰۲</b><h3>پیلاتس</h3><p>هاجر محمدی</p><div class="photo" id="pilates"></div></article>
+      <article><b>۰۳</b><h3>یوگا</h3><p>ملینا عالمی</p><div class="photo" id="yoga"></div></article>
+      <article><b>۰۴</b><h3>فیتنس</h3><p>نرگس خلیلی، شادی علیدادی</p><div class="photo" id="fitness"></div></article>
+      <article><b>۰۵</b><h3>ژیمناستیک</h3><p>فاطمه حسینی</p><div class="photo" id="gymnastics"></div></article>
+      <article><b>۰۶</b><h3>تکواندو</h3><p>لیلا نقدی</p><div class="photo" id="taekwondo"></div></article>
+      <article><b>۰۷</b><h3>کیک بوکسینگ</h3><p>فهیمه رحیم‌زاده</p><div class="photo" id="kickboxing"></div></article>
+      <article><b>۰۸</b><h3>ایساتیس</h3><p>بهار شهریسوند</p><div class="photo" id="isatis"></div></article>
+    </div>
+  </section>
+  <section class="wrap" id="team">
+    <div class="slider-head">
+      <h2>مربیان تاراز</h2>
+      <div class="coach-tools">
+        <label class="coach-query">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="coachSearch" aria-label="جستجوی نام مربی" placeholder="جستجوی مربی" autocomplete="off">
+        </label>
+        <label class="coach-filter">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg>
+          <select id="coachSport" aria-label="فیلتر رشته"><option value="">همه رشته‌ها</option></select>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </label>
+      </div>
+      <div class="controls">
+        <button id="coachPrev" aria-controls="coachList" aria-label="مربی قبلی">→</button>
+        <output id="coachCount"></output>
+        <button id="coachNext" aria-controls="coachList" aria-label="مربی بعدی">←</button>
+      </div>
+    </div>
+    <div class="coaches" id="coachList" tabindex="0" role="region" aria-label="فهرست مربیان">
+      <article>
+        <div class="photo" id="coach1"></div>
+        <details><summary>یاسمن چنانه<sub>مربی بدنسازی</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های بدنسازی با یاسمن چنانه، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach2"></div>
+        <details><summary>شادی علیدادی<sub>مربی بدنسازی</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های بدنسازی با شادی علیدادی، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach3"></div>
+        <details><summary>ملیکا ملکی<sub>مربی بدنسازی</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های بدنسازی با ملیکا ملکی، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach4"></div>
+        <details><summary>طلعت آقاجری<sub>مربی بدنسازی</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های بدنسازی با طلعت آقاجری، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach5"></div>
+        <details><summary>هاجر محمدی<sub>مربی پیلاتس</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های پیلاتس با هاجر محمدی، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach6"></div>
+        <details><summary>ملینا عالمی<sub>مربی یوگا</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های یوگا با ملینا عالمی، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach7"></div>
+        <details><summary>نرگس خلیلی<sub>مربی فیتنس</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های فیتنس با نرگس خلیلی، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach8"></div>
+        <details><summary>فاطمه حسینی<sub>مربی ژیمناستیک</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های ژیمناستیک با فاطمه حسینی، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach9"></div>
+        <details><summary>لیلا نقدی<sub>مربی تکواندو</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های تکواندو با لیلا نقدی، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach10"></div>
+        <details><summary>فهیمه رحیم‌زاده<sub>مربی کیک بوکسینگ</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های کیک بوکسینگ با فهیمه رحیم‌زاده، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach11"></div>
+        <details><summary>بهار شهریسوند<sub>مربی ایساتیس</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های ایساتیس با بهار شهریسوند، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+      <article>
+        <div class="photo" id="coach12"></div>
+        <details><summary>شادی علیدادی<sub>مربی فیتنس</sub></summary>
+          <p>برای اطلاع از ساعت کلاس‌های فیتنس با شادی علیدادی، از <a href="#contact"><u>پذیرش باشگاه</u></a> بپرسید.</p>
+        </details>
+      </article>
+    </div>
+  </section>
+  <section class="wrap" id="staff" aria-labelledby="staff-title">
+    <small>تیم تاراز</small>
+    <h2 id="staff-title">کادر اداری باشگاه</h2>
+    <div class="staff-list">
+      <article>
+        <div><h3>مؤسس</h3><p>فرشته شیرازیان</p></div>
+      </article>
+      <article>
+        <div><h3>مدیریت</h3><p>نگین سلیمانی</p></div>
+      </article>
+      <article>
+        <div><h3>مدیر داخلی</h3><p>نازنین قاسمی</p></div>
+      </article>
+      <article>
+        <div><h3>کارمند دفتر</h3><p>مژگان بابازاده</p></div>
+      </article>
+      <article>
+        <div><h3>کارمند دفتر</h3><p>دنیا مرادی</p></div>
+      </article>
+    </div>
+  </section>
+  <section id="schedule"><div class="wrap">
+    <small>زمان‌بندی تمرین‌ها</small><h2>برنامه هفتگی کلاس‌ها</h2>
+    <div class="tabs" role="group" aria-label="روز هفته"></div>
+    <div id="times" aria-live="polite">
+      <div class="session" data-days="0 2 4">
+        <div><strong>پیلاتس</strong><span>هاجر محمدی</span><span class="weekdays">شنبه، دوشنبه، چهارشنبه</span></div>
+        <span><time datetime="09:00">۰۹:۰۰</time> تا <time datetime="10:00">۱۰:۰۰</time></span>
+      </div>
+      <div class="session" data-days="0 2 4">
+        <div><strong>فیتنس</strong><span>شادی علیدادی</span><span class="weekdays">شنبه، دوشنبه، چهارشنبه</span></div>
+        <span><time datetime="10:00">۱۰:۰۰</time> تا <time datetime="11:00">۱۱:۰۰</time></span>
+      </div>
+      <div class="session" data-days="0 2 4">
+        <div><strong>پیلاتس</strong><span>هاجر محمدی</span><span class="weekdays">شنبه، دوشنبه، چهارشنبه</span></div>
+        <span><time datetime="16:00">۱۶:۰۰</time> تا <time datetime="17:00">۱۷:۰۰</time></span>
+      </div>
+      <div class="session" data-days="0 2 4">
+        <div><strong>فیتنس</strong><span>نرگس خلیلی</span><span class="weekdays">شنبه، دوشنبه، چهارشنبه</span></div>
+        <span><time datetime="17:00">۱۷:۰۰</time> تا <time datetime="18:00">۱۸:۰۰</time></span>
+      </div>
+      <div class="session" data-days="0 2 4">
+        <div><strong>فیتنس</strong><span>شادی علیدادی</span><span class="weekdays">شنبه، دوشنبه، چهارشنبه</span></div>
+        <span><time datetime="18:00">۱۸:۰۰</time> تا <time datetime="19:00">۱۹:۰۰</time></span>
+      </div>
+      <div class="session" data-days="0 2">
+        <div><strong>یوگا</strong><span>ملینا عالمی</span><span class="weekdays">شنبه، دوشنبه</span></div>
+        <span><time datetime="19:00">۱۹:۰۰</time> تا <time datetime="20:30">۲۰:۳۰</time></span>
+      </div>
+      <div class="session" data-days="0 2 4">
+        <div><strong>کیک بوکسینگ</strong><span>فهیمه رحیم‌زاده</span><span class="weekdays">شنبه، دوشنبه، چهارشنبه</span></div>
+        <span><time datetime="20:00">۲۰:۰۰</time> تا <time datetime="21:30">۲۱:۳۰</time></span>
+      </div>
+      <div class="session" data-days="1 3">
+        <div><strong>ژیمناستیک</strong><span>فاطمه حسینی</span><span class="weekdays">یکشنبه، سه‌شنبه</span></div>
+        <span><time datetime="16:00">۱۶:۰۰</time> تا <time datetime="17:30">۱۷:۳۰</time></span>
+      </div>
+      <div class="session" data-days="1 3 5">
+        <div><strong>ایساتیس</strong><span>بهار شهریسوند</span><span class="weekdays">یکشنبه، سه‌شنبه، پنجشنبه</span></div>
+        <span><time datetime="17:30">۱۷:۳۰</time> تا <time datetime="18:30">۱۸:۳۰</time></span>
+      </div>
+      <div class="session" data-days="1 3">
+        <div><strong>تکواندو · سانس اول</strong><span>لیلا نقدی</span><span class="weekdays">یکشنبه، سه‌شنبه</span></div>
+        <span><time datetime="18:30">۱۸:۳۰</time> تا <time datetime="20:00">۲۰:۰۰</time></span>
+      </div>
+      <div class="session" data-days="1 3">
+        <div><strong>تکواندو · سانس دوم</strong><span>لیلا نقدی</span><span class="weekdays">یکشنبه، سه‌شنبه</span></div>
+        <span><time datetime="20:00">۲۰:۰۰</time> تا <time datetime="21:30">۲۱:۳۰</time></span>
+      </div>
+      <div class="session" data-days="5">
+        <div><strong>تکواندو · سانس دوم</strong><span>لیلا نقدی</span><span class="weekdays">پنجشنبه</span></div>
+        <span><time datetime="19:00">۱۹:۰۰</time> تا <time datetime="20:30">۲۰:۳۰</time></span>
+      </div>
+      <p hidden>برای این روز کلاسی ثبت نشده.</p>
+    </div>
+  </div></section>
+  <section class="wrap" id="awards" data-nosnippet>
+    <small>افتخارات تاراز · نمونه</small><h2>روی سکوی قهرمانی</h2>
+    <p>مسابقات استانی ۱۴۰۴</p>
+    <div class="grid">
+      <article><div class="photo" id="winner1"></div><strong>مقام اول</strong><h3>آوا نوری</h3>پاورلیفتینگ</article>
+      <article><div class="photo" id="winner2"></div><strong>مقام دوم</strong><h3>نیلوفر حسینی</h3>کراس‌فیت</article>
+      <article><div class="photo" id="winner3"></div><strong>مقام سوم</strong><h3>هستی اکبری</h3>آمادگی جسمانی</article>
+      <article><div class="photo" id="winner4"></div><strong>مقام اول</strong><h3>یاسمن زارع</h3>پرس سینه</article>
+      <article><div class="photo" id="winner5"></div><strong>مقام دوم</strong><h3>شبنم جعفری</h3>وزنه‌برداری</article>
+    </div>
+  </section>
+  <section class="wrap split" id="cafeMenu" data-nosnippet>
+    <div><small>منوی نمونه</small><h2>بوفه تاراز</h2>
+      <div class="session">نوشیدنی <strong>اسموتی موز و بادام</strong></div>
+      <div class="session">میان‌وعده <strong>ماست یونانی و گرانولا</strong></div>
+      <div class="session">غذای سبک <strong>رپ مرغ و سبزیجات</strong></div>
+      <div class="session">قهوه <strong>اسپرسو و لاته</strong></div>
+    </div>
+    <div class="photo" id="cafe"></div>
+  </section>
+<section class="wrap" id="faq">
+        <h2>سوالات متداول</h2>
+        <details>
+          <summary>برای جلسه اول چی همراه داشته باشم؟</summary>
+          <p>
+            لباس راحت ورزشی، کفش تمیز مخصوص سالن، حوله شخصی و بطری آب همراهت
+            بیار.
+          </p>
+        </details>
+        <details>
+          <summary>پیلاتس و یوگا چه فرقی دارن؟</summary>
+          <p>
+            در پیلاتس بیشتر روی کنترل حرکت و تقویت عضلات مرکزی کار می‌کنی. در
+            یوگا تمرکز بیشتری روی تنفس، کشش و تعادل داری.
+          </p>
+        </details>
+        <details>
+          <summary>چطور ساعت کلاس‌ها رو ببینم؟</summary>
+          <p>
+            در بخش <a href="#schedule"><u>برنامه هفتگی</u></a
+            >، روز مورد نظرت رو انتخاب کن تا ساعت و نام کلاس‌های همون روز نمایش
+            داده بشه.
+          </p>
+        </details>
+      </section>
+<section class="wrap banner"><h2>برای تمرین بعدی آماده‌ای؟</h2><a class="btn" href="#schedule">دیدن برنامه ←</a></section>
+<section class="wrap" id="contact">
+  <small>ارتباط با تاراز</small>
+  <h2>آدرس و تلفن باشگاه</h2>
+  <address>
+    <div>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      <strong>آدرس باشگاه</strong>
+      <span>اهواز، کوی گلستان، خیابان خرداد، بین اسفند و اقبال، پلاک ۴۰۵</span>
+    </div>
+    <div>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h5l2 5-3 2a16 16 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>
+      <strong>تلفن پذیرش</strong>
+      <span class="phones"><a dir="ltr" href="tel:+986133742053">۰۶۱۳۳۷۴۲۰۵۳</a> <a dir="ltr" href="tel:+986133742001">۰۶۱۳۳۷۴۲۰۰۱</a></span>
+    </div>
+  </address>
+</section>
+</main>
+<footer class="wrap bar"><strong>باشگاه بانوان تاراز</strong><a href="#home">بازگشت به بالا ↑</a></footer>
+</body></html>
