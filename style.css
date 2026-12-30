@@ -1,11 +1,21 @@
 @font-face{font-family:Vazir;src:url(font.woff2);font-weight:100 900;font-display:swap}
 :root{
+  color-scheme:only dark;
+  --banner-end:#092536;
   --navy:#041621;
   --oil:#073348;
   --yellow:#ffdc37;
   --line:#ffffff29;
   --muted:#bacbd2;
   --placeholder:DeepPink;
+}
+@media(max-width:700px){
+  :root{
+    --navy:#103247;
+    --oil:#15516a;
+    --banner-end:#123e55;
+    --muted:#d4e4eb;
+  }
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--navy);color:white;font:16px/1.9 Vazir,Tahoma,sans-serif}
@@ -34,7 +44,21 @@ nav a:hover,summary:hover,footer a:hover,em,small,sub,strong{color:var(--yellow)
 .hero:before{content:"";left:10px;background:var(--yellow)}
 small{font-weight:750;font-size:15px}
 h1 small{display:block;letter-spacing:normal;margin-bottom:16px;line-height:1.9}
-address .phones{display:flex;flex-wrap:wrap;gap:4px 16px}
+body{-webkit-user-select:none;user-select:none}
+#contact address span:not(.phones),#contact .phones a{
+  -webkit-user-select:text;
+  user-select:text;
+}
+address .phones{display:flex;flex-wrap:wrap;gap:6px 12px}
+.phones a{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:48px;padding-inline:10px;color:var(--yellow);
+  font-weight:700;white-space:nowrap;touch-action:manipulation;
+}
+@media(max-width:600px){
+  address .phones{margin:12px 0 0}
+  .phones a{flex:1 0 auto;background:var(--navy);border-radius:8px}
+}
 .phones a:hover{text-decoration:underline}
 #times [hidden],#times.filtered .weekdays{display:none}
 #times .weekdays{grid-column:1/-1}
@@ -65,7 +89,7 @@ article p{font-size:15px;margin:4px 0 18px}
 #team .slider-head{margin:0 0 16px}
 .coach-tools{
   display:flex;align-items:center;min-width:0;flex:1;max-width:530px;
-  background:linear-gradient(110deg,var(--oil),#092536);
+  background:linear-gradient(110deg,var(--oil),var(--banner-end));
   border:1px solid #ffffff36;border-radius:14px;padding:4px;
 }
 .coach-tools label{position:relative;min-width:0;border-radius:10px}
